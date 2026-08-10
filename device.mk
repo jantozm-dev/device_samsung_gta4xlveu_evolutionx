@@ -332,3 +332,5 @@ PRODUCT_COPY_FILES += \
 
 # Proprietary components
 $(call inherit-product, vendor/samsung/gta4xlveu/gta4xlveu-vendor.mk)
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/rootdir/vendor/firmware-modem/.gitkeep:$(TARGET_COPY_OUT_VENDOR)/firmware-modem/.gitkeep
