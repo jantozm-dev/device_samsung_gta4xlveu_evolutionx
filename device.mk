@@ -334,5 +334,10 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf \
     $(LOCAL_PATH)/configs/wifi/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/WCNSS_qcom_cfg.ini
 
+# OTA updater feed (Evolution X Updater app)
+# JSON-Schema + Upload-Workflow: ~/ota_publish.sh
+PRODUCT_SYSTEM_PROPERTIES += \
+    evolution.updater.uri=https://archive.org/download/evox-gta4xlveu-ota/ota.json
+
 # Proprietary components
 $(call inherit-product, vendor/samsung/gta4xlveu/gta4xlveu-vendor.mk)
